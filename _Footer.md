@@ -1,1 +1,1 @@
-Page Footer
+Copyright (c) 2020 by Hoàng Tuấn Anh.
